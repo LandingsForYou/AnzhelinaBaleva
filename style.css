@@ -411,7 +411,7 @@ button {
 
 .requests-section {
   overflow: hidden;
-  background: var(--color-bg);
+  background: var(--color-white);
   scroll-margin-top: 85px;
 }
 .requests-hero .hero-text {
@@ -498,7 +498,7 @@ button {
   flex-direction: column;
   padding: clamp(22px, 2.1vw, 34px);
   border: 1px solid var(--color-line);
-  background: #ebe2d6;
+  background: var(--color-bg);
 }
 
 .request-card__header {
@@ -1852,7 +1852,7 @@ body:has(.flow-dialog[open]) {
 
 /* Professional practice — about page */
 .practice-section {
-  background: var(--color-bg);
+  background: var(--color-white);
 }
 .practice-layout {
   display: grid;
