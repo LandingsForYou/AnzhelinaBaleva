@@ -1,0 +1,134 @@
+<!doctype html>
+
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      content="Анжеліна Балєва — психолог. Онлайн та офлайн у Чернігові."
+      name="description"
+    />
+    <title>Анжеліна Балєва — психолог</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a aria-label="На головну" class="brand" href="index.html"
+        ><img alt="Анжеліна Балєва" src="img/logo-light.webp"
+      /></a>
+
+      <a class="button button-primary" data-book="" href="#booking"
+        ><span class="button-label"
+          ><svg aria-hidden="true" class="button-icon" viewbox="0 0 24 24">
+            <path
+              d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2z"
+              stroke-linejoin="round"
+            ></path>
+          </svg>
+          Записатися</span
+        >
+        <span aria-hidden="true" class="button-arrow"></span>
+      </a>
+      <div aria-label="Мова" class="language-switch">
+        <button aria-pressed="true" data-lang="uk" type="button">УКР</button
+        ><button aria-pressed="false" data-lang="ru" type="button">РУС</button>
+      </div>
+      <button
+        aria-controls="menuPanel"
+        aria-expanded="false"
+        aria-label="Відкрити меню"
+        class="burger"
+        type="button"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+    <div aria-hidden="true" class="menu-layer" inert="">
+      <button
+        aria-label="Закрити меню"
+        class="menu-backdrop"
+        type="button"
+      ></button>
+      <aside
+        aria-label="Меню сайту"
+        aria-modal="true"
+        class="menu-panel"
+        id="menuPanel"
+        role="dialog"
+      >
+        <div class="menu-top">
+          <button aria-label="Закрити меню" class="menu-close" type="button">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <div class="menu-grid">
+          <nav aria-label="Навігація сайтом" class="menu-nav">
+            <a aria-current="page" href="index.html">Головна</a
+            ><a href="about.html">Про мене</a
+            ><a href="requests.html">З чим я працюю</a
+            ><a href="start.html">З чого почати?</a
+            >
+          </nav>
+        </div>
+        <div class="menu-footer"><a class="button button-primary" data-book="" href="#booking">Записатися на консультацію<span aria-hidden="true" class="button-arrow"></span></a><span>Онлайн • Офлайн у Чернігові</span></div>
+      </aside>
+    </div>
+    <main>
+      <section class="hero" id="home">
+        <div aria-hidden="true" class="hero-media">
+          <img alt="Анжеліна Балєва" src="img/hero.webp" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-name">АНЖЕЛІНА БАЛЄВА</p>
+          <p class="hero-kicker">
+            Психолог • 15 років практики • 15 000+ годин роботи з клієнтами
+          </p>
+          <h1>
+            Допомагаю зрозуміти, що з вами відбувається, і знайти рішення,
+            <em>яке буде вашим.</em>
+          </h1>
+          <div class="hero-text">
+            <p>Коли складно зробити вибір.</p>
+            <p>Коли звичні способи справлятися більше не працюють.</p>
+            <p>Коли зовні все добре, але всередині — ні.</p>
+          </div>
+          <p class="hero-location">Онлайн • Офлайн у Чернігові</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-book="">
+              <span class="button-label"
+                ><svg
+                  aria-hidden="true"
+                  class="button-icon"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-7-7l2-2z"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+                Записатися на консультацію</span
+              >
+              <span class="button-arrow"></span></button
+            ><a class="button button-secondary" href="start.html">
+              Не знаю, з чого почати<span class="button-arrow"></span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog class="flow-dialog" id="checkup" aria-labelledby="flow-title">
+      <button aria-label="Закрити" class="menu-close" data-close="">
+        <span></span><span></span>
+      </button>
+      <div id="flow-content"></div>
+    </dialog>
+    <script defer="" src="app.js"></script>
+  </body>
+</html>
